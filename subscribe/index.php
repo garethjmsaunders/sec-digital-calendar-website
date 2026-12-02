@@ -54,8 +54,8 @@
 
             <!-- Perpetual -->
             <h2>Perpetual (deprecated)</h2>
-            <p>Note: this version is being deprecated. It contains around 27 years' worth of data and it getting too large.</p>
-            <p><a href="https://calendar.google.com/calendar/ical/1u7edrnsjrmdtqs4k0n79sf6g0%40group.calendar.google.com/public/basic.ics" id="js-perpetual-btn" class="btn btn-secondary">Copy link to SEC calendar (All years) .ics (auto updates annually)</a></p>
+            <p>Note: this version is being deprecated. It contains around 27 years' worth of data and it is getting too large and throwing errors with some calendar applications.</p>
+            <p><a href="https://calendar.google.com/calendar/ical/1u7edrnsjrmdtqs4k0n79sf6g0%40group.calendar.google.com/public/basic.ics" id="js-perpetual-btn" class="btn btn-secondary">Copy link to SEC calendar (All years) .ics</a></p>
             <p><textarea id="js-perpetual-textarea" class="w-100 text-bg-dark ical-feed" width="100%">https://calendar.google.com/calendar/ical/1u7edrnsjrmdtqs4k0n79sf6g0%40group.calendar.google.com/public/basic.ics</textarea></p>
 
 
