@@ -44,13 +44,21 @@
             <h1>Subscribe</h1>
             <p class="lead">Subscribe to the iCalendar feed to view it alongside your existing calendar.</p>
 
-            <p>To see this information in your digital calendar, subscribe to the iCalendar file which auto updates each November, an <tt>.ics</tt> file hosted by Google Calendar.</p>
+            <p>To see this information in your digital calendar, subscribe to the iCalendar file for year you wish to follow. This is an <tt>.ics</tt> file hosted by Google Calendar.</p>
             <p><strong>Click the button below</strong> to copy the iCalendar feed URL to your clipboard. Or manually copy and paste the URL from the box  below.</p>
 
+            <!-- 2026-2027 -->
+            <h2>2026-2027</h2>
+            <p><a href="https://calendar.google.com/calendar/ical/47ace4085e50b1064058ead86710e9dac7f654ff39a4abb2e696bd75e9fbcbe9%40group.calendar.google.com/public/basic.ics" id="js-year-btn" class="btn btn-primary">Copy link to SEC calendar (2026–2027) .ics</a></p>
+            <p><textarea id="js-year-textarea" class="w-100 ical-feed text-bg-dark">https://calendar.google.com/calendar/ical/47ace4085e50b1064058ead86710e9dac7f654ff39a4abb2e696bd75e9fbcbe9%40group.calendar.google.com/public/basic.ics</textarea></p>
+
             <!-- Perpetual -->
-            <p><a href="https://calendar.google.com/calendar/ical/1u7edrnsjrmdtqs4k0n79sf6g0%40group.calendar.google.com/public/basic.ics" id="js-perpetual-btn" class="btn btn-primary">Copy link to SEC calendar (All years) .ics (auto updates annually)</a></p>
+            <h2>Perpetual (deprecated)</h2>
+            <p>Note: this version is being deprecated. It contains around 27 years' worth of data and it getting too large.</p>
+            <p><a href="https://calendar.google.com/calendar/ical/1u7edrnsjrmdtqs4k0n79sf6g0%40group.calendar.google.com/public/basic.ics" id="js-perpetual-btn" class="btn btn-secondary">Copy link to SEC calendar (All years) .ics (auto updates annually)</a></p>
             <p><textarea id="js-perpetual-textarea" class="w-100 text-bg-dark ical-feed" width="100%">https://calendar.google.com/calendar/ical/1u7edrnsjrmdtqs4k0n79sf6g0%40group.calendar.google.com/public/basic.ics</textarea></p>
-            
+
+
             <ul>
                 <li><a href="https://support.google.com/calendar/answer/37118?hl=en-GB">How to subscribe using Google Calendar</a></li>
                 <li><a href="https://support.google.com/calendar/answer/37100?hl=en&co=GENIE.Platform%3DAndroid">How to subscribe using Android</a></li>
